@@ -1,0 +1,9 @@
+@import "tailwindcss";
+@theme {
+    --shadow-card:rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    --shadow-nav:rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    --shadow-table:rgba(100, 100, 111, 0.2) 0px 0px 10px 0px;
+    --shadow-darkCard:rgba(255, 255, 255, 0.30) 0px 2px 6px;
+    --font-logo:  "Bricolage Grotesque", sans-serif;
+}
+@custom-variant dark (&:where(.dark , .dark *));
